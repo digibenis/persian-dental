@@ -15,8 +15,7 @@ jobs:
           p=Path('index.html')
           s=p.read_text(encoding='utf-8')
           line='طراحی سایت و سئو: <a href="https://digibenis.ir" target="_blank" rel="noopener">DigiBenis</a>'
-          old='''        <p>مشاوره و رزرو نوبت: <a href="tel:+989105929795" dir="ltr">۰۹۱۰-۵۹۲-۹۷۹۵</a></p>
-      </div>'''
+          old='        <p>مشاوره و رزرو نوبت: <a href="tel:+989105929795" dir="ltr">۰۹۱۰-۵۹۲-۹۷۹۵</a></p>\n      </div>'
           new=old.replace('      </div>', '        <p>'+line+'</p>\n      </div>')
           assert s.count(old)==1, s.count(old)
           p.write_text(s.replace(old,new),encoding='utf-8')
