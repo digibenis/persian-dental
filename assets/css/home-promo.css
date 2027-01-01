@@ -1,0 +1,140 @@
+/* =========================================================
+   Persian Dental — نوار مستقل معرفی صفحه ایمپلنت دندان (صفحه اصلی)
+   ========================================================= */
+.promo-section {
+  padding-block: 0 clamp(3rem, 6vw, 4.8rem);
+}
+.promo-band {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding: 1.05rem 1.35rem;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: radial-gradient(420px 200px at 88% -20%, rgba(111, 211, 184, 0.28), transparent 70%),
+    linear-gradient(120deg, var(--teal-800) 0%, var(--teal-950) 100%);
+  color: #fff;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+.promo-band::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 9%;
+  bottom: -96px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(217, 184, 108, 0.32);
+  pointer-events: none;
+}
+.promo-band:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+.promo-icon {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  width: 54px;
+  height: 54px;
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  background: rgba(111, 211, 184, 0.16);
+  color: var(--mint-300);
+}
+.promo-icon .icon {
+  font-size: 1.7rem;
+}
+.promo-body {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.promo-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-size: 1.14rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.6;
+}
+.promo-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem 0.62rem;
+  border-radius: 999px;
+  background: var(--gold-400);
+  color: var(--teal-950);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.75;
+}
+.promo-desc {
+  color: #bcdcd6;
+  font-size: 0.87rem;
+  line-height: 1.9;
+}
+.promo-cta {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.68rem 1.2rem;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--teal-900);
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 0.25s var(--ease);
+}
+.promo-cta .icon {
+  font-size: 1.05rem;
+  transition: transform 0.3s var(--ease);
+}
+.promo-band:hover .promo-cta {
+  background: var(--mint-100);
+}
+.promo-band:hover .promo-cta .icon {
+  transform: translateX(-4px);
+}
+
+@media (max-width: 720px) {
+  .promo-band {
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    padding: 1rem 1.05rem;
+    border-radius: 22px;
+  }
+  .promo-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+  }
+  .promo-icon .icon {
+    font-size: 1.45rem;
+  }
+  .promo-title {
+    font-size: 1.04rem;
+  }
+  .promo-desc {
+    font-size: 0.8rem;
+    line-height: 1.85;
+  }
+  .promo-cta {
+    width: 100%;
+    justify-content: center;
+  }
+}
